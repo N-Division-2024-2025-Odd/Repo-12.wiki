@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Information Table</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sr. No.</th>
+                <th>Name</th>
+                <th>Roll No.</th>
+                <th>USN</th>
+                <th>Email ID</th>
+                <th>Phone No.</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Manasa Deshpande</td>
+                <td>1433</td>
+                <td>01fe24bec270</td>
+                <td>01fe24bec270@kletech.ac.in</td>
+                <td>7204389940</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Priyanka Handigol</td>
+                <td>1436</td>
+                <td>01fe24bec089</td>
+                <td>01fe24bec089@kletech.ac.in</td>
+                <td>8217393102</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Spoorti Agadi</td>
+                <td>1452</td>
+                <td>01fe24bec140</td>
+                <td>01fe24bec140@kletech.ac.in</td>
+                <td>8197840869</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Siddharth Bannad</td>
+                <td>1410</td>
+                <td>01fe24bec246</td>
+                <td>01fe24bec246@kletech.ac.in</td>
+                <td>9110439165</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Adarsh Patil</td>
+                <td>1431</td>
+                <td>01fe24bec268</td>
+                <td>01fe24bec268@kletech.ac.in</td>
+                <td>8971620465</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
