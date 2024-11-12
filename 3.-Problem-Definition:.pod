@@ -1,0 +1,131 @@
+# **Need Statement:**
+
+"There is a need for a simple and efficient sieving machine to separate particles of different sizes in materials like sand, flour, and soil. This prototype will help improve the speed and accuracy of material separation in various industries."
+## **Questions & Answers**
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimization Questions and Answers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        caption {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Optimization Questions and Answers</h1>
+    <p>This table contains 10 questions, answers, objective functions, constraints, and functions for optimization problems.</p>
+
+    <div class="table-container">
+        <table>
+            <caption>Optimization Questions, Answers, Objective Functions, Constraints, and Functions</caption>
+            <thead>
+                <tr>
+                    <th>Question</th>
+                    <th>Answer</th>
+                    <th>Objectives</th>
+                    <th>Functions</th>
+                    <th>Constraints</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>What should be the dimensions of the prototype?</td>
+                    <td>It should be 2 feet by 2 feet.</td>
+                    <td></td>
+                    <td></td>
+                    <td>yes</td>
+                </tr>
+                <tr>
+                    <td>How does the seiving machine improve the material seperation? </td>
+                    <td>By increasing the speed and accuracy of the material seperation.</td>
+                    <td>yes</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>How does the prototype reduce the labour work?</td>
+                    <td>Reduces manual labour hereby automating the sieving process.</td>
+                    <td>yes</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>How will the prototype detect when sieving is complete?</td>
+                    <td>It should have an integrated sensor to detect the completion.</td>
+                    <td></td>
+                    <td>yes</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>What type of materials can the prototype handle?</td>
+                    <td>It should handle powder and granules.</td>
+                    <td></td>
+                    <td></td>
+                    <td>yes</td>
+                </tr>
+                <tr>
+                    <td>What should the prototype do when it completes the sieving process?</td>
+                    <td>It should alaram and notify the process.</td>
+                    <td></td>
+                    <td>yes</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>How does the noise and vibration impact the design?</td>
+                    <td>Needs to be designed to keep noise and vibration low.</td>
+                    <td></td>
+                    <td></td>
+                    <td>yes</td>
+                </tr>
+                <tr>
+                    <td>What type of sensors does the prototype require?</td>
+                    <td>It should have weight and completion sensors.</td>
+                    <td></td>
+                    <td>yes</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>What kind of maintainence schedule should be established?</td>
+                    <td>Monthly checks for battery and sensor functionality.</td>
+                    <td></td>
+                    <td>yes</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>What is your primary concern with existing seiving processess?</td>
+                    <td>Reduction of manual labour work and save time and energy.</td>
+                    <td>yes</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
